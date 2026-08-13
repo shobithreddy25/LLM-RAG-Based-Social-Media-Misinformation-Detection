@@ -1,0 +1,6 @@
+{
+  "name": "Social Misinformation Detector",
+  "description": "A professional real-world misinformation analysis platform for journalists and researchers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

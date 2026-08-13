@@ -1,0 +1,456 @@
+{
+  "id": "analysis_1781533286098",
+  "postText": "Vaccines contain secret tracking microchips.",
+  "predictedLabel": "Real",
+  "confidenceScore": 0.6852,
+  "classificationSource": "ml_model",
+  "explanation": "Local rules indicate that this claim contradicts known fact advisory telemetry recorded across governmental databases.\n\n[Fallacy Check]: None\n[Defense Brief]: The World Health Organization (WHO) and global public health agencies have issued a joint report clarifying that vaccines do not contain microchips, tracking devices, or metallic components. Microchip technology cannot scale to liquid suspension fit for microscopic needle delivery. Vaccines are composed of active antigens, mRNA or viral vectors, lipids, salts, and sterile water, which undergo rigorous safety testing to prevent transmission of viral agents, safely triggering immune responses.",
+  "verdict": "Likely True",
+  "evidence": [
+    {
+      "id": "v2",
+      "title": "World Health Organization Guidelines on Vaccination Safety and Microchip Allegations",
+      "content": "The World Health Organization (WHO) and global public health agencies have issued a joint report clarifying that vaccines do not contain microchips, tracking devices, or metallic components. Microchip technology cannot scale to liquid suspension fit for microscopic needle delivery. Vaccines are composed of active antigens, mRNA or viral vectors, lipids, salts, and sterile water, which undergo rigorous safety testing to prevent transmission of viral agents, safely triggering immune responses.",
+      "category": "Health",
+      "date": "2025-11-08",
+      "source": "World Health Organization"
+    },
+    {
+      "id": "v20",
+      "title": "Pediatric Association Disproves Association Between Vaccination Schedule and Infant Autism",
+      "content": "Decades of multi-million infant epidemiological registry studies across several nations have consistently shown there is no correlation between standard childhood vaccine dosages and autism spectral traits. Initial claims published in 1998 were retracted for fraudulent data handling and scientific misconduct. Pediatric boards emphasize that vaccines protect children from deadly infections of measles, mumps, rubella, and polio.",
+      "category": "Health",
+      "date": "2026-05-25",
+      "source": "American Academy of Pediatrics"
+    },
+    {
+      "id": "v8",
+      "title": "Ministry of Energy Clarifies Water-Powered Car Conversions are Thermodynamically Impossible",
+      "content": "Patent offices and thermodynamic labs have issued a educational publication explaining that water cannot be directly used as a fuel source to create net positive propulsion in regular engines. The process of splitting water into hydrogen and oxygen (electrolysis) requires more electricity than the combustion of those gases generates, conforming to the First and Second Laws of Thermodynamics. Claims of 'secret hydrogen water cars' being suppressed by authorities are classified as conspiracy myths.",
+      "category": "Technology",
+      "date": "2025-12-05",
+      "source": "Thermodynamics Journal & patent Association"
+    }
+  ],
+  "timestamp": "7:51:26 pm",
+  "cascadeGraph": {
+    "nodes": [
+      {
+        "id": "usr_01",
+        "label": "usr_01",
+        "name": "FactCheckBureau",
+        "followers": 45000,
+        "isBot": false,
+        "x": 479.07873057863594,
+        "y": 245.63698694854295,
+        "degreeCentrality": 0.15,
+        "pageRank": 0.0323,
+        "betweennessCentrality": 0.3474,
+        "community": 0,
+        "influenceScore": 0.8824
+      },
+      {
+        "id": "usr_02",
+        "label": "usr_02",
+        "name": "AssociatedPress_Feed",
+        "followers": 2450000,
+        "isBot": false,
+        "x": 477.1348292466894,
+        "y": 286.194142733064,
+        "degreeCentrality": 0.2,
+        "pageRank": 0.0415,
+        "betweennessCentrality": 0.2816,
+        "community": 0,
+        "influenceScore": 13.0229
+      },
+      {
+        "id": "usr_03",
+        "label": "usr_03",
+        "name": "AcademicWatchdog",
+        "followers": 11000,
+        "isBot": false,
+        "x": 467.3564710859817,
+        "y": 298.609593099353,
+        "degreeCentrality": 0.2,
+        "pageRank": 0.0415,
+        "betweennessCentrality": 0.2158,
+        "community": 0,
+        "influenceScore": 0.795
+      },
+      {
+        "id": "usr_04",
+        "label": "usr_04",
+        "name": "PublicHealthOffice",
+        "followers": 580000,
+        "isBot": false,
+        "x": 450.0962842329722,
+        "y": 312.66580401638396,
+        "degreeCentrality": 0.2,
+        "pageRank": 0.0415,
+        "betweennessCentrality": 0.2158,
+        "community": 1,
+        "influenceScore": 3.64
+      },
+      {
+        "id": "usr_real_5",
+        "label": "usr_real_5",
+        "name": "ScienceDaily",
+        "followers": 104725,
+        "isBot": false,
+        "x": 475.63180209391794,
+        "y": 416.9431890367756,
+        "degreeCentrality": 0.15,
+        "pageRank": 0.0441,
+        "betweennessCentrality": 0.0974,
+        "community": 0,
+        "influenceScore": 1.1501
+      },
+      {
+        "id": "usr_real_6",
+        "label": "usr_real_6",
+        "name": "GlobalFinanceReports",
+        "followers": 172393,
+        "isBot": false,
+        "x": 415.3308988020521,
+        "y": 437.9714881389841,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0441,
+        "betweennessCentrality": 0,
+        "community": 0,
+        "influenceScore": 1.2898
+      },
+      {
+        "id": "usr_real_7",
+        "label": "usr_real_7",
+        "name": "NatureUpdates",
+        "followers": 130126,
+        "isBot": false,
+        "x": 362.91248953489344,
+        "y": 421.4273079010903,
+        "degreeCentrality": 0.15,
+        "pageRank": 0.0441,
+        "betweennessCentrality": 0.0974,
+        "community": 1,
+        "influenceScore": 1.2771
+      },
+      {
+        "id": "usr_real_8",
+        "label": "usr_real_8",
+        "name": "EuroTechReview",
+        "followers": 34462,
+        "isBot": false,
+        "x": 302.44564765527645,
+        "y": 411.7162058597392,
+        "degreeCentrality": 0.1,
+        "pageRank": 0.0441,
+        "betweennessCentrality": 0.05,
+        "community": 0,
+        "influenceScore": 0.7001
+      },
+      {
+        "id": "usr_real_9",
+        "label": "usr_real_9",
+        "name": "MetroCourier",
+        "followers": 217276,
+        "isBot": false,
+        "x": 278.93436387985935,
+        "y": 372.12363319785396,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0441,
+        "betweennessCentrality": 0,
+        "community": 0,
+        "influenceScore": 1.5142
+      },
+      {
+        "id": "usr_real_10",
+        "label": "usr_real_10",
+        "name": "CNEOS_Watch",
+        "followers": 189293,
+        "isBot": false,
+        "x": 241.54880759419152,
+        "y": 340.5271530056526,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0441,
+        "betweennessCentrality": 0,
+        "community": 1,
+        "influenceScore": 1.3743
+      },
+      {
+        "id": "usr_real_11",
+        "label": "usr_real_11",
+        "name": "WHO_Coordinating",
+        "followers": 208181,
+        "isBot": false,
+        "x": 211.39685477472176,
+        "y": 265.7751326958366,
+        "degreeCentrality": 0.1,
+        "pageRank": 0.0441,
+        "betweennessCentrality": 0.05,
+        "community": 0,
+        "influenceScore": 1.5687
+      },
+      {
+        "id": "usr_real_12",
+        "label": "usr_real_12",
+        "name": "EPA_Global_Alert",
+        "followers": 281624,
+        "isBot": false,
+        "x": 224.27694862494857,
+        "y": 224.99303351059956,
+        "degreeCentrality": 0.15,
+        "pageRank": 0.0441,
+        "betweennessCentrality": 0.0974,
+        "community": 0,
+        "influenceScore": 2.0346
+      },
+      {
+        "id": "usr_real_13",
+        "label": "usr_real_13",
+        "name": "FinanceDigest",
+        "followers": 274038,
+        "isBot": false,
+        "x": 230.39471307608687,
+        "y": 168.8512040521551,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0441,
+        "betweennessCentrality": 0,
+        "community": 1,
+        "influenceScore": 1.798
+      },
+      {
+        "id": "usr_consumer_14",
+        "label": "usr_consumer_14",
+        "name": "Citizen_Observer_100",
+        "followers": 1462,
+        "isBot": false,
+        "x": 189.552302469155,
+        "y": 50.655400612361625,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0511,
+        "betweennessCentrality": 0,
+        "community": 1,
+        "influenceScore": 0.491
+      },
+      {
+        "id": "usr_consumer_15",
+        "label": "usr_consumer_15",
+        "name": "Citizen_Observer_101",
+        "followers": 472,
+        "isBot": false,
+        "x": 256.9394600719149,
+        "y": 16.012458976762748,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0511,
+        "betweennessCentrality": 0,
+        "community": 0,
+        "influenceScore": 0.4861
+      },
+      {
+        "id": "usr_consumer_16",
+        "label": "usr_consumer_16",
+        "name": "Citizen_Observer_102",
+        "followers": 1005,
+        "isBot": false,
+        "x": 330.58192844620436,
+        "y": -18.598955622392584,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0698,
+        "betweennessCentrality": 0,
+        "community": 0,
+        "influenceScore": 0.6387
+      },
+      {
+        "id": "usr_consumer_17",
+        "label": "usr_consumer_17",
+        "name": "Citizen_Observer_103",
+        "followers": 272,
+        "isBot": false,
+        "x": 431.057966317609,
+        "y": -39.72001316470759,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0511,
+        "betweennessCentrality": 0,
+        "community": 1,
+        "influenceScore": 0.4851
+      },
+      {
+        "id": "usr_consumer_18",
+        "label": "usr_consumer_18",
+        "name": "Citizen_Observer_104",
+        "followers": 411,
+        "isBot": false,
+        "x": 493.45725323845755,
+        "y": -18.72732854657307,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0511,
+        "betweennessCentrality": 0,
+        "community": 0,
+        "influenceScore": 0.4858
+      },
+      {
+        "id": "usr_consumer_19",
+        "label": "usr_consumer_19",
+        "name": "Citizen_Observer_105",
+        "followers": 101,
+        "isBot": false,
+        "x": 589.0557694136007,
+        "y": 24.414172638160434,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0511,
+        "betweennessCentrality": 0,
+        "community": 0,
+        "influenceScore": 0.4842
+      },
+      {
+        "id": "usr_consumer_20",
+        "label": "usr_consumer_20",
+        "name": "Citizen_Observer_106",
+        "followers": 1367,
+        "isBot": false,
+        "x": 639.831554591294,
+        "y": 88.35114286195434,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0698,
+        "betweennessCentrality": 0,
+        "community": 0,
+        "influenceScore": 0.6405
+      },
+      {
+        "id": "usr_consumer_21",
+        "label": "usr_consumer_21",
+        "name": "Citizen_Observer_107",
+        "followers": 1349,
+        "isBot": false,
+        "x": 681.1473885945206,
+        "y": 173.25334684224453,
+        "degreeCentrality": 0.05,
+        "pageRank": 0.0511,
+        "betweennessCentrality": 0,
+        "community": 0,
+        "influenceScore": 0.4905
+      }
+    ],
+    "links": [
+      {
+        "source": "usr_01",
+        "target": "usr_02",
+        "type": "mentions",
+        "weight": 10
+      },
+      {
+        "source": "usr_01",
+        "target": "usr_03",
+        "type": "retweets",
+        "weight": 6
+      },
+      {
+        "source": "usr_01",
+        "target": "usr_04",
+        "type": "shares",
+        "weight": 7
+      },
+      {
+        "source": "usr_02",
+        "target": "usr_real_5",
+        "type": "retweets",
+        "weight": 5
+      },
+      {
+        "source": "usr_03",
+        "target": "usr_real_6",
+        "type": "retweets",
+        "weight": 4
+      },
+      {
+        "source": "usr_04",
+        "target": "usr_real_7",
+        "type": "retweets",
+        "weight": 6
+      },
+      {
+        "source": "usr_02",
+        "target": "usr_real_8",
+        "type": "retweets",
+        "weight": 4
+      },
+      {
+        "source": "usr_03",
+        "target": "usr_real_9",
+        "type": "retweets",
+        "weight": 5
+      },
+      {
+        "source": "usr_04",
+        "target": "usr_real_10",
+        "type": "retweets",
+        "weight": 6
+      },
+      {
+        "source": "usr_02",
+        "target": "usr_real_11",
+        "type": "retweets",
+        "weight": 4
+      },
+      {
+        "source": "usr_03",
+        "target": "usr_real_12",
+        "type": "retweets",
+        "weight": 4
+      },
+      {
+        "source": "usr_04",
+        "target": "usr_real_13",
+        "type": "retweets",
+        "weight": 4
+      },
+      {
+        "source": "usr_real_7",
+        "target": "usr_consumer_14",
+        "type": "shares",
+        "weight": 1
+      },
+      {
+        "source": "usr_real_5",
+        "target": "usr_consumer_15",
+        "type": "shares",
+        "weight": 1
+      },
+      {
+        "source": "usr_real_11",
+        "target": "usr_consumer_16",
+        "type": "shares",
+        "weight": 1
+      },
+      {
+        "source": "usr_real_7",
+        "target": "usr_consumer_17",
+        "type": "shares",
+        "weight": 1
+      },
+      {
+        "source": "usr_real_5",
+        "target": "usr_consumer_18",
+        "type": "shares",
+        "weight": 1
+      },
+      {
+        "source": "usr_real_12",
+        "target": "usr_consumer_19",
+        "type": "shares",
+        "weight": 1
+      },
+      {
+        "source": "usr_real_8",
+        "target": "usr_consumer_20",
+        "type": "shares",
+        "weight": 1
+      },
+      {
+        "source": "usr_real_12",
+        "target": "usr_consumer_21",
+        "type": "shares",
+        "weight": 1
+      }
+    ]
+  }
+}

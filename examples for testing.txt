@@ -1,0 +1,8 @@
+False:
+Drinking warm lemon water completely cures cancer.
+A devastating solar flare will destroy the entire global electrical grid tomorrow.
+
+True:
+Vaccination programs undergo extensive safety testing before approval.
+Official election results are certified by election commissions.
+Public health agencies recommend vaccines based on scientific evidence.
